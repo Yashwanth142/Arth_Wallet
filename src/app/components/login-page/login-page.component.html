@@ -1,0 +1,39 @@
+<div class="arth-login">
+    <h2>Arth Wallet</h2>
+    <p class="subtitle">
+      {{ isRegisterMode ? 'Create Account' : 'Secure Login' }}
+    </p>
+  
+    <form [formGroup]="authForm" (ngSubmit)="submit()">
+  
+      <input
+        type="text"
+        placeholder="Username"
+        formControlName="username"
+      />
+  
+      <input
+        *ngIf="isRegisterMode"
+        type="email"
+        placeholder="Email"
+        formControlName="email"
+      />
+  
+      <input
+        type="password"
+        placeholder="Password"
+        formControlName="password"
+      />
+  
+      <button type="submit">
+        {{ isRegisterMode ? 'Register' : 'Login' }}
+      </button>
+    </form>
+  
+    <p class="toggle" (click)="toggleMode()">
+      {{ isRegisterMode
+        ? 'Already have an account? Login'
+        : 'New here? Register' }}
+    </p>
+  </div>
+  

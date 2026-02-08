@@ -1,0 +1,90 @@
+/* FULL PAGE BACKGROUND */
+:host {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+  }  
+  
+  
+  /* Gradient animation */
+  @keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+  
+  /* LOGIN CARD */
+  .arth-login {
+    width: 360px;
+    margin: 0;
+    padding: 30px;
+    background: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(10px);
+    color: #ffffff;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    animation: fadeSlide 0.8s ease;
+  }
+  
+  .arth-login h2 {
+    margin-bottom: 5px;
+  }
+  
+  /* Card entry animation */
+  @keyframes fadeSlide {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  .subtitle {
+    font-size: 14px;
+    color: #9ad1ff;
+    margin-bottom: 20px;
+  }
+  
+  input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+  }
+  
+  button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background: #2ecc71;
+    color: #000;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.2s ease;
+  }
+  
+  button:hover {
+    background: #27ae60;
+    transform: scale(1.03);
+  }
+  
+  .toggle {
+    margin-top: 15px;
+    color: #9ad1ff;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  
+  .toggle:hover {
+    text-decoration: underline;
+  }
+  
